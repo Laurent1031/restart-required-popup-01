@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "Restart required to install an update you won't notice, "
-    "closing 40 tabs and the one unsaved paragraph you actually liked. "
-    "[Now] [In 10 minutes, mid-presentation]"
+    "Restart required to finish an update you won't notice, "
+    "closing 40 tabs and deleting the one unsaved paragraph you actually liked. "
+    "[Restart now] [Remind me mid-presentation]"
 )
 
 os.makedirs("/output", exist_ok=True)
